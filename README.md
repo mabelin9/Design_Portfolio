@@ -15,7 +15,7 @@ A responsive graphic design portfolio built with plain HTML, CSS, and JavaScript
 3. **2D Animation Practice:** links to the original [Behance project](https://www.behance.net/gallery/259901543/Practice-2D-animation-work).
 4. **Listening Beyond the Soundprint:** a Spotify listening-data visualization exploration.
 
-Project covers currently use CSS-based placeholder compositions. Replace them with original project artwork when ready; the covers are not representations of the final submitted work.
+The current project covers are CSS-based visual placeholders, not screenshots or reproductions of the finished work. The project descriptions have been expanded using details shared by the designer. The Behance profile is linked, and the known 2D animation project links directly to its original page. Behance did not expose the profile gallery or original project images to the available retrieval tools, so no artwork has been copied or guessed. To complete the visual case studies, add exported images/screenshots from the original Behance projects.
 
 ## Source files
 - index.html — page content and semantic structure
@@ -29,6 +29,7 @@ Open index.html in a browser. No build tools or dependencies are required. Googl
 - Update page title and introductory copy in index.html.
 - Change design tokens at the top of styles.css to adjust the palette.
 - Update project descriptions in the projectDetails object in script.js.
+- Add original project images to the repository and replace the CSS placeholder covers in index.html when the artwork is available.
 - Replace CSS placeholder covers with original project images as they become available.
 - Behance links are included. No email address or fictional résumé details have been added.
 
