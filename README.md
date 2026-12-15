@@ -69,3 +69,16 @@ Place the 20 uploaded WebP files in `assets/portfolio/` using their original fil
 - `1000129507.webp` — Cpt App Icon (logo)
 
 The HTML references these exact paths. Once the image files are committed to this folder, they will appear in the gallery. The gallery uses the uploaded images without cropping them; visitors can open each image at full size.
+
+
+## Multi-page structure
+- `index.html` — homepage and collection directory
+- `logo.html` — logo work gallery
+- `3d.html` — 3D work gallery
+- `posters.html` — poster and editorial gallery
+- `typography.html` — typography gallery
+- `featured.html` — selected branding, motion, and digital concepts
+- `about.html` — about page
+- `contact.html` — contact page
+
+Each page shares the same responsive navigation and visual system. The gallery image files still need to be uploaded to `assets/portfolio/` as described above.
